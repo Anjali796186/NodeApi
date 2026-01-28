@@ -1,0 +1,3 @@
+- [x] Add loginController function to controller/authController.js
+- [x] Add POST /login route to routes/authRoutes.js
+- [x] Test the login API endpoint
